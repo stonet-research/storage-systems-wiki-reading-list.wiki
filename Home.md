@@ -1,3 +1,5 @@
+Outdated please refer to https://github.com/stonet-research/stonet-research.github.io/wiki
+
 ## Welcome to the storage-systems wiki!
 
 [[getting-started-with-storage-research]]
